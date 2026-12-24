@@ -1,6 +1,6 @@
 # Happy to Have Lived — Privacy Policy
 
-*Last updated: December 23, 2026*
+*Last updated: December 24, 2026*
 
 ## Summary
 
@@ -51,4 +51,4 @@ If a later version handles data differently, for example by offering iCloud sync
 
 ## Contact
 
-David Williams — williamsbdavid@gmail.com
+David Williams — happytohavelived@gmail.com
