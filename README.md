@@ -3,8 +3,8 @@
 Four projects, one common thread: each started with a problem I wanted solved.
 
 - **A grant intelligence platform** I built for me and my colleagues at ServeMinnesota — replacing hours of manual cross-referencing with structured queries, and a web app that makes years of institutional knowledge quickly and deeply queryable for non-technical colleagues.
-- **A value-alignment iOS app** that starts from what you value, helps you structure goals that reflect those values, and tracks the activities that support them — derived from a practice I've been using myself for over a year.
-- **A pace-departure calculator** built for time blindness. Instead of "leave in 15 minutes," it shows the pace you'd need to arrive on time, updated live.
+- **Happy to Have Lived**, an app on the App Store that starts from what you value, helps you set goals that serve it, and keeps a record of what you did. It grew out of a practice I have followed since spring 2025.
+- **Ample Margin**, a departure planner built with time blindness in mind. It tells you when to start getting ready, when to leave, and how fast you would need to go.
 - **An ambient three-slot intention keeper** for iOS, iPadOS, watchOS, and macOS. Three short lines — the few things you want to keep in front of you today — visible from the lock screen, the watch face, and the menu bar, so you walk past them rather than open the app.
 
 I'm a self-taught programmer with a Ph.D. in Philosophy. Each of the projects began from a workflow I was close enough to see clearly. Details about my background, stack, and how to reach me are at the bottom of this page.
@@ -88,117 +88,139 @@ This is a direct continuation of the impulse behind GMS: make a decade of instit
 - [`architecture.md`](grant-management-system/architecture.md) — system design, data model, query DSL, and design decisions
 - [`etl-pipeline-overview.md`](grant-management-system/etl-pipeline-overview.md) — how data flows from raw sources to structured, searchable records
 - [`sample-queries.sql`](grant-management-system/sample-queries.sql) — analytical queries against the database, including the Pareto query shown above
-- [`mock/generate_mock.py`](grant-management-system/mock/generate_mock.py) — the generator that produces the synthetic database used for these screenshots
 
 
 ### Happy to Have Lived
 
 **A goal-planning app that starts with what matters, not what's due.**
 
-Happy to Have Lived begins with values: what do you think is worthwhile? From there, you define goals that connect to those values, set time-boxed terms to focus your energy, and record actions — including imports from Apple Health. The Reflect tab shows how your values, goals, and actions connect, so you can see whether what you're doing aligns with what you care about.
+*On the [App Store](https://apps.apple.com/app/id6755055036), free, in English, French, German and Spanish.*
+
+Happy to Have Lived starts with a question: what do you value? You name what matters to you, set goals that serve it, and set down what you did. Over time you can notice how what you do connects to what matters. There are no points to earn and no streaks to protect.
 
 #### Why this exists
 
-The app is the codification of a practice I've been running on myself since spring 2025. Every ten weeks I set a small number of goals tied to a theme, track them, and review. Four terms in — *Exploratory*, *Writing, Body Stability, and More Programming*, *Mindfulness*, and the current *Early Spring* — the approach has held up well enough that I wanted to give it a proper home beyond a spreadsheet and a Dataview dashboard.
+The app grew out of a practice I have been running on myself since spring 2025. Every ten weeks or so I pick a theme, set a small number of goals, keep track, and look back. It held up well enough that I wanted to give it a proper home beyond a spreadsheet and a Dataview dashboard.
 
-The design comes from what I noticed about my own habit apps and trackers: they were excellent at reminding me to do things, and uninformative about whether those things were worth doing. Happy to Have Lived inverts the order. The first question is "what do you value?" Goals descend from values, actions serve goals, and the Reflect tab closes the loop so the user can see whether the daily activity and the stated values are actually in the same room.
+The design comes from what I noticed about habit apps and trackers: they were good at reminding me to do things, and said little about whether those things were worth doing. Happy to Have Lived turns the order around. Values come first, goals serve values, actions serve goals, and looking back shows whether daily life and stated values are in the same room.
 
-The ten-week term length is deliberate: long enough for real progress, short enough that the end is always visible. Each term is a chapter with a focus, not an open-ended to-do list.
+A **season** is a stretch of time with a name and a theme: ten weeks, a semester, the months until a move. It is long enough for real progress and short enough that the end is in sight.
 
-#### How it works
+#### What it does
 
-The app is organized around four tabs:
+- **Name what matters.** A value can be as specific as being present with your kids or as broad as integrity, in your own words.
+- **Give a season its shape.** Choose the goals that belong to it. When it ends, decide which to carry on, which to rest and which are finished, and keep one thing to remember.
+- **Hold what you expect of yourself.** Goals, milestones, commitments and obligations are kept apart, and you name your own measures.
+- **Set down what you did.** Log an action and link it to one goal or several. Workouts, sleep, mindful minutes and mood entries can come in from Apple Health.
+- **Look back.** See where your time went, which values it served, and what you wrote along the way.
+- **Close at hand.** Home Screen widgets, Apple Watch, Siri, Shortcuts and Spotlight.
 
-- **Now** — Today's view. What's active, what needs attention, a daily greeting.
-- **Plan** — Define values, set goals, create time-boxed terms. The facilitated start flow walks new users through articulating what matters before asking them to plan anything.
-- **Record** — Log actions toward your goals. Import workouts from Apple Health so exercise counts as progress without manual entry.
-- **Reflect** — See patterns. Value Connections shows which values your goals serve. Review past terms to understand what worked.
+There is no account, no advertising and no analytics in the app. ([Privacy policy](happy-to-have-lived/privacy-policy.md), [support](happy-to-have-lived/support.md))
 
 #### Screenshots
 
-| Facilitated Start | Now | Plan | Reflect |
-|:-:|:-:|:-:|:-:|
-| ![Onboarding](happy-to-have-lived/screenshots/01-facilitated-start.png) | ![Daily view](happy-to-have-lived/screenshots/02-now.png) | ![Planning](happy-to-have-lived/screenshots/03-plan.png) | ![Reflection](happy-to-have-lived/screenshots/04-reflect.png) |
-| Begin with what matters | Today's focus | Values → goals → terms | See how it connects |
+All screenshots use an invented season.
 
-| Values | Record |
+| Now | Plan | Reflect |
+|:-:|:-:|:-:|
+| ![Now](happy-to-have-lived/screenshots/iphone/01-now.png) | ![Plan](happy-to-have-lived/screenshots/iphone/02-plan.png) | ![Reflect](happy-to-have-lived/screenshots/iphone/03-align.png) |
+| What you owe and what you are working toward | This season and its goals | Where your time went |
+
+| Look back | Close the season | A card to keep |
+|:-:|:-:|:-:|
+| ![Look back](happy-to-have-lived/screenshots/iphone/04-record.png) | ![Close the season](happy-to-have-lived/screenshots/iphone/05-close-season.png) | ![A card to keep](happy-to-have-lived/screenshots/iphone/06-card.png) |
+| Finished goals, past seasons, your words | Carry on, rest or finished | Something to share, if you like |
+
+**On Apple Watch**
+
+| Goals | Log an amount | Logged |
+|:-:|:-:|:-:|
+| <img src="happy-to-have-lived/screenshots/watch/01-goals.png" alt="Goals" width="200"> | <img src="happy-to-have-lived/screenshots/watch/02-log.png" alt="Log an amount" width="200"> | <img src="happy-to-have-lived/screenshots/watch/03-logged.png" alt="Logged" width="200"> |
+| The season at a glance | Count it where you are | Undo if you need to |
+
+**On iPad**
+
+| Now | Plan |
 |:-:|:-:|
-| ![Values entry](happy-to-have-lived/screenshots/05-values.png) | ![Actions + Health](happy-to-have-lived/screenshots/06-record.png) |
-| Articulate what you value | Log actions, import from Health |
+| ![Now](happy-to-have-lived/screenshots/ipad/now.png) | ![Plan](happy-to-have-lived/screenshots/ipad/plan.png) |
+| Today | The season |
 
 #### Architecture
 
-This is the project where I went deep on Swift and domain modeling. Unlike RunningBehind (where I prioritized shipping), Happy to Have Lived is where I practiced building a real data model from first principles — asking what a goal actually *is*, what it means for a value to connect to an action, how to represent progress without flattening it into a percentage.
+This is the project where I went deep on Swift and domain modeling. Unlike Ample Margin (where I prioritized shipping), Happy to Have Lived is where I practiced building a real data model from first principles — asking what a goal actually *is*, what it means for a value to connect to an action, how to represent progress without flattening it into a percentage.
 
-Three-layer Swift Package Manager structure with normalized SQLite models (via GRDB), a centralized `@Observable` DataStore that bridges database observation to SwiftUI, and on-device language generation via Apple Intelligence. The database pushes changes, the store holds state, views react automatically.
+Three-layer Swift Package Manager structure with normalized SQLite models (via SQLiteData, built on GRDB), a centralized `@Observable` DataStore that bridges database observation to SwiftUI, and on-device language generation via Apple Intelligence. The database pushes changes, the store holds state, views react automatically.
 
-**Stack:** Swift 6.2, SwiftUI, GRDB, SQLite, HealthKit, Apple Intelligence (Foundation Models), AppIntents
+**Stack:** Swift 6.2, SwiftUI, SQLiteData, GRDB, CloudKit, HealthKit, WidgetKit, WatchConnectivity, Apple Intelligence (Foundation Models), App Intents
 
-Currently in active development toward v1.0. This app is approved for testing via Apple TestFlight: https://testflight.apple.com/join/rrpQRxYJ
+### Ample Margin
 
-### RunningBehind
+**A departure planner for people who lose track of time.**
 
-**A departure calculator for people who lose track of time.**
+*On the [App Store](https://apps.apple.com/app/id6759641102) under its first name, RunningBehind. The screenshots below show Ample Margin, the next version, which is not released yet.*
 
-Standard calendar alerts say "leave in 15 minutes."  For some of us, 15 minutes from now is a nebulous feeling of not-quite-now. RunningBehind answers a different question: What pace do I need to get there on time? It continuously recalculates as time passes, translating a countdown into something concrete and embodied.
+"Leave in 15 minutes" is easy to say and hard to feel. Ample Margin works backward from when you need to arrive and tells you when to start getting ready, when to leave, and how fast you would need to go.
 
 #### Why this exists
 
-Someone close to me lives with time blindness. The problem isn't not knowing when to leave — it's that "20 minutes" and "2 minutes" feel the same until it's two minutes too late. RunningBehind reframes departure as a physical relationship between your body and a destination. When the required pace shifts from "easy stroll" to "brisk walk" to "you'd better run," that's legible in a way a ticking number isn't.
+Someone close to me lives with time blindness. The problem isn't not knowing when to leave. It's that "20 minutes" and "2 minutes" feel the same until it's two minutes too late. A pace is something your body understands: an easy stroll, a brisk walk, almost a jog.
 
 #### How it works
 
-You pick a destination and an arrival time. The app calculates a route, factors in your prep time (coat, keys, shoes) and arrival buffer (parking, elevator, finding the room), and tells you: *right now, you'd need to walk at 3.2 mph.* That number updates live. As time passes without you leaving, the pace climbs. Color-coded urgency — green, amber, red — makes the state immediately visible.
-
-Once you depart, GPS tracking switches the display: now it shows your actual pace against the required pace, so you know if you're on track or need to pick it up.
+You pick a place, say when you need to arrive, and choose how you are travelling. The things you do before leaving count too: shoes, keys, water bottle. Add them as steps, check them off, and the app keeps the leave-by time honest. Once you're moving, it shows your estimated arrival and your pace against the pace you need. It never scores you and never scolds.
 
 **Key features:**
-- Real-time pace calculation with urgency visualization
-- Prep checklists with live time recalculation as you check items off
-- Calendar integration — upcoming events surface as suggested destinations
-- Custom travel modes (walking, cycling, driving) with per-mode speed units
-- Live Activities on the lock screen during active journeys
-- Journey history for reviewing patterns
+- Get-ready and leave-by times, with the pace needed
+- A checklist of steps, each with its own length
+- Your own travel modes and paces, such as "With the dog"
+- Lock Screen Live Activities and Apple Watch
+- Calendar events, if you connect them, suggest places you're already going
+- A history of where you've been and where the time went
 
 #### Screenshots
 
-**Setting up a departure** — pick a place, pick a time, pick how you're traveling:
+All places and trips shown are invented.
 
-| Empty start | Walking calculated | Detail expanded | Map route |
-|:-:|:-:|:-:|:-:|
-| ![Empty departure](ample-margin/screenshots/iphone/01-departure-empty.png) | ![Walking pace](ample-margin/screenshots/iphone/04-departure-walking-calculated.png) | ![How it was calculated](ample-margin/screenshots/iphone/06-departure-detail-expanded.png) | ![Route on map](ample-margin/screenshots/iphone/07-route-map.png) |
-| empty state — "where are you going?" | 1.2 mph — start getting ready | breakdown of prep + travel | the route, on the map |
+| Plan | Getting ready | On the way |
+|:-:|:-:|:-:|
+| ![Plan](ample-margin/screenshots/iphone/01-plan.png) | ![Getting ready](ample-margin/screenshots/iphone/02-getting-ready.png) | ![On the way](ample-margin/screenshots/iphone/03-on-the-way.png) |
+| When to start and when to leave | Steps counted in | Pace now against pace needed |
 
-**Modes carry their own pace and prep** — same trip, three different bodies:
+| Lock Screen: a step | Lock Screen: on the way |
+|:-:|:-:|
+| <img src="ample-margin/screenshots/iphone/04-lock-ready.png" alt="Lock Screen: a step" width="300"> | <img src="ample-margin/screenshots/iphone/05-lock-journey.png" alt="Lock Screen: on the way" width="300"> |
+| The next step, with a Done button | Arrival at a glance |
 
-| Walking | Cycling | A custom mode (Aura — sailing) | Editing a mode |
-|:-:|:-:|:-:|:-:|
-| ![Walking](ample-margin/screenshots/iphone/05-prep-checklist-active.png) | ![Cycling on track](ample-margin/screenshots/iphone/14-journey-cycling-active.png) | ![Aura mode](ample-margin/screenshots/iphone/08-departure-aura-mode.png) | ![Edit mode](ample-margin/screenshots/iphone/19-edit-mode.png) |
-| prep checklist for a walk | live pace, on track, 17 min margin | a user-defined sailing mode | per-mode pace, prep, units |
+| Pick a place | Places | Modes | History | One journey |
+|:-:|:-:|:-:|:-:|:-:|
+| ![Pick a place](ample-margin/screenshots/iphone/06-pick-a-place.png) | ![Places](ample-margin/screenshots/iphone/07-places.png) | ![Modes](ample-margin/screenshots/iphone/08-modes.png) | ![History](ample-margin/screenshots/iphone/09-history.png) | ![One journey](ample-margin/screenshots/iphone/10-journey-detail.png) |
+| Recent and saved | Kept close | Your own paces | Where you have been | Where the time went |
 
-**Living with it** — places you keep close, history of where you've been, settings:
+**On Apple Watch**
 
-| Pick a place | Places list | History | Settings |
-|:-:|:-:|:-:|:-:|
-| ![Pick a place modal](ample-margin/screenshots/iphone/15-pick-a-place-modal.png) | ![Places list](ample-margin/screenshots/iphone/16-places-list.png) | ![History](ample-margin/screenshots/iphone/20-history.png) | ![Settings](ample-margin/screenshots/iphone/21-settings.png) |
+| A step | Start | On the way |
+|:-:|:-:|:-:|
+| <img src="ample-margin/screenshots/watch/01-step.png" alt="A step" width="200"> | <img src="ample-margin/screenshots/watch/02-start.png" alt="Start" width="200"> | <img src="ample-margin/screenshots/watch/03-on-the-way.png" alt="On the way" width="200"> |
+| Check it off | When to get ready | When to arrive |
 
-**On iPad**, the same model in a wider frame:
+**On iPad**
 
-| Empty | Picking a place | Cycling, planning | Live journey |
-|:-:|:-:|:-:|:-:|
-| ![iPad empty](ample-margin/screenshots/ipad/01-departure-empty.png) | ![iPad pick a place](ample-margin/screenshots/ipad/02-pick-a-place-modal.png) | ![iPad cycling](ample-margin/screenshots/ipad/04-departure-cycling-detail.png) | ![iPad journey](ample-margin/screenshots/ipad/06-journey-cycling-active.png) |
+| Plan | Getting ready | On the way |
+|:-:|:-:|:-:|
+| ![Plan](ample-margin/screenshots/ipad/plan.png) | ![Getting ready](ample-margin/screenshots/ipad/ready.png) | ![On the way](ample-margin/screenshots/ipad/journey.png) |
+| Plan the trip | Work through steps | Follow along |
 
 #### Built with AI
 
-RunningBehind was built primarily through prompting — Claude Code writing Swift while I focused on product decisions, scope discipline, and shipping. This was a deliberate choice: unlike the Grant Management System, where I went deep on architecture and data modeling, here the goal was to define a narrow feature set, get to the App Store, and learn what it takes to maintain a shipped product.
+Ample Margin was built primarily through prompting — Claude Code writing Swift while I focused on product decisions, scope discipline, and shipping. This was a deliberate choice: unlike the Grant Management System, where I went deep on architecture and data modeling, here the goal was to define a narrow feature set, get to the App Store, and learn what it takes to maintain a shipped product.
 
 What I practiced: describing intent clearly enough to produce usable code, recognizing when generated code was structurally wrong even when it compiled, and saying no to features that didn't belong in v1.
 
-The app is feature-complete and in testing. Currently used daily by the person I built it for.
+Currently used daily by the person I built it for.
 
-**Stack:** Swift 6.2, SwiftUI, GRDB, SQLite, MapKit, CoreLocation, EventKit, ActivityKit
+**Stack:** Swift 6.2, SwiftUI, GRDB, SQLite, MapKit, Core Location, EventKit, ActivityKit, WatchConnectivity
 
-Read more: [`building-with-ai.md`](ample-margin/building-with-ai.md) — prompting strategy, what I learned, and the user story
+Read more: [`building-with-ai.md`](ample-margin/building-with-ai.md) — prompting strategy, what I learned, and the user story. [Privacy policy](ample-margin/privacy-policy.md).
 
 ### Just These Things
 
@@ -214,23 +236,14 @@ The product commits to **three slots**. Not a list, not a stack, not a project �
 
 #### Screenshots
 
-| iPhone — lock | Apple Watch | Mac — menu bar |
-|:-:|:-:|:-:|
-| ![Lock-screen widget](just-these-things/screenshots/05-ios-lock-widget.png) | ![Watch face](just-these-things/screenshots/10-watch-face.png) | ![Menu bar dropdown](just-these-things/screenshots/14-mac-menu-bar.png) |
-| The rectangular widget | A complication and the watch app | Always one click away |
-
-| iPhone — app | iPhone — edit | iPad — lock |
-|:-:|:-:|:-:|
-| ![iOS slots view](just-these-things/screenshots/04-ios-app.png) | ![Edit sheet](just-these-things/screenshots/07-ios-edit.png) | ![iPad lock-screen widgets](just-these-things/screenshots/09-ipad-lock-widgets.png) |
-| The full app — three lines, a date, "look back" | One short line. You can change it whenever. | Reading at arm's length |
-
-The cross-platform pitch — same three things, in five densities:
-
-![The five-surface story](just-these-things/screenshots/03-ambient-cross-platform.png)
+| A blank page | Three things |
+|:-:|:-:|
+| <img src="just-these-things/screenshots/01-empty.png" alt="A blank page" width="300"> | <img src="just-these-things/screenshots/02-three-things.png" alt="Three things" width="300"> |
+| Begin whenever you're ready | Kept where you can see them |
 
 #### How it works
 
-The contents of the three slots live in a SwiftData store synced through the user's private CloudKit database, so the same three lines appear on every signed-in device within seconds. The watch projection is a separate, denormalized read model pushed via WatchConnectivity — fast to render on the small surface, written to its own SwiftData container so widget timeline reloads don't contend with the main app's writes.
+The contents of the three slots live in a SwiftData store synced through the user's private CloudKit database, so the same three lines appear on every signed-in device within seconds. The watch gets a separate, denormalized read model pushed via WatchConnectivity — fast to render on the small surface, written to its own SwiftData container so widget timeline reloads don't contend with the main app's writes.
 
 Editing is intent-driven. The same `SetSlotIntent` backs the in-app editor sheet, Siri ("set thing two to *finish the letter*"), the Shortcuts app, and Spotlight — one App Intent, one validation path, one place where the cardinal voice rules live. Slot indices translate at the boundary: the user thinks 1-based (i / ii / iii); the repository is 0-based.
 
@@ -238,7 +251,7 @@ The brand and the app are designed together. Newsreader italic, ink on bone pape
 
 **Stack:** Swift 6.2, SwiftUI, SwiftData (+ CloudKit), AppIntents, WidgetKit, ActivityKit, WatchConnectivity, Icon Composer
 
-In active development. Currently usable on a single device; iCloud sync and watch projection are wired and validating on real hardware.
+Not released yet. The iPhone app works; the widgets, watch and iCloud sync are built and still need testing on real devices.
 
 [`privacy-policy.md`](just-these-things/privacy-policy.md)
 

@@ -1,4 +1,6 @@
-# RunningBehind — Building with AI
+# Ample Margin — Building with AI
+
+*Written while the app was called RunningBehind, its name up to version 2.1.*
 
 RunningBehind was built primarily through prompting — Claude Code writing Swift while I focused on product decisions, scope discipline, and shipping. This was a deliberate choice, and a different kind of practice than the Grant Management System, where I went deep on architecture and data modeling. Here, the goal was: define a narrow feature set, get to the App Store, and learn what it takes to maintain a shipped product.
 
@@ -32,4 +34,4 @@ They use it daily. The feedback loop — real person, real departures, real cons
 
 ## Current status
 
-RunningBehind is feature-complete for v1 and in testing. The plan is to ship to the App Store once I have a support website live (this portfolio). After that, the practice shifts to maintenance: bug reports, OS updates, user feedback, and deciding what's worth adding vs. what's scope creep.
+RunningBehind has since shipped to the App Store. Now the practice shifts to maintenance: bug reports, OS updates, user feedback, and deciding what's worth adding vs. what's scope creep.
