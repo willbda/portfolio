@@ -157,7 +157,7 @@ Three-layer Swift Package Manager structure with normalized SQLite models (via S
 
 **A departure planner for people who lose track of time.**
 
-*On the [App Store](https://apps.apple.com/app/id6759641102) under its first name, RunningBehind. The screenshots below show Ample Margin, the next version, which is not released yet.*
+*On the [App Store](https://apps.apple.com/app/id6759641102) under its first name, RunningBehind. The screenshots below show Ample Margin, the next version, which is waiting for App Store approval.*
 
 "Leave in 15 minutes" is easy to say and hard to feel. Ample Margin works backward from when you need to arrive and tells you when to start getting ready, when to leave, and how fast you would need to go.
 
